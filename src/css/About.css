@@ -1,23 +1,85 @@
-/* About.css */
-
-#about-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 20px;
-    color: lightsteelblue;
-    background: #333333;
-    padding: 20px;
-    border-radius: 10px;
-    font-family: monospace;
-    max-width: 700px;
+.hero-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+    gap: 28px;
+    align-items: stretch;
+    padding: 46px 0 72px;
 }
 
-#about-text {
-    text-align: justify-all;
-    margin: 10px 0;
-    max-width: 700px;
-    color: white;
-    font-family: "Times New Roman", serif;
+.hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
+.hero-summary {
+    max-width: 780px;
+    margin: 24px 0 0;
+    color: var(--muted);
+    font-size: 1.08rem;
+    line-height: 1.78;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.hero-actions a {
+    padding: 0 18px;
+}
+
+.hero-panel {
+    display: grid;
+    gap: 14px;
+    align-content: center;
+    padding: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    background:
+        linear-gradient(145deg, rgba(15, 22, 35, 0.96), rgba(32, 47, 67, 0.96)),
+        var(--surface-strong);
+    color: #ffffff;
+    box-shadow: var(--shadow);
+}
+
+.hero-panel div {
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.metric {
+    display: block;
+    color: var(--warm);
+    font-size: 2.4rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.metric-label {
+    display: block;
+    margin-top: 8px;
+    color: rgba(255, 255, 255, 0.78);
+    line-height: 1.45;
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+        padding-top: 28px;
+    }
+
+    .hero-panel {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .hero-panel {
+        grid-template-columns: 1fr;
+    }
 }
