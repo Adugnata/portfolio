@@ -71,22 +71,22 @@ const ContactForm = () => {
 
     return (
         <form className="contact-form" onSubmit={handleFormSubmit}>
-            {submitStatus === 'success' && <p className="success">Email sent successfully!</p>}
-            {submitStatus === 'failure' && <p className="error">Error sending email. Please try again.</p>}
+            {submitStatus === 'success' && <p className="success" role="status">Email sent successfully!</p>}
+            {submitStatus === 'failure' && <p className="error" role="alert">Error sending email. Please try again.</p>}
 
-            <label htmlFor="name">Name:</label>
+            <label htmlFor="name">Name</label>
             <input type="text" id="name" name="name" value={formData.name} onChange={handleInputChange} required />
-            {errors.name && <p className="error">{errors.name}</p>}
+            {errors.name && <p className="error" role="alert">{errors.name}</p>}
 
-            <label htmlFor="email">Email:</label>
+            <label htmlFor="email">Email</label>
             <input type="email" id="email" name="email" value={formData.email} onChange={handleInputChange} required />
-            {errors.email && <p className="error">{errors.email}</p>}
+            {errors.email && <p className="error" role="alert">{errors.email}</p>}
 
-            <label htmlFor="message">Message:</label>
+            <label htmlFor="message">Message</label>
             <textarea id="message" name="message" rows="4" value={formData.message} onChange={handleInputChange} required></textarea>
-            {errors.message && <p className="error">{errors.message}</p>}
+            {errors.message && <p className="error" role="alert">{errors.message}</p>}
 
-            <button type="submit">Submit</button>
+            <button type="submit">Send message</button>
         </form>
     );
 };

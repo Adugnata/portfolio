@@ -1,10 +1,15 @@
 {
-  "bio": "Experienced Software Engineer with 10+ years of expertise in full-stack development, microservices, and cloud-native solutions across AWS, Azure, and GCP. Holds dual Master’s degrees in Computer Science from Maharishi International University and the University of Pisa. Skilled in Java, Python, TypeScript, Spring Boot, NestJS, and modern DevOps practices. Proven track record delivering enterprise-scale applications at organizations including Walmart Global Tech, NTT DATA, and the Development Bank of Ethiopia. Passionate about clean code, scalable architecture, and continuous learning in emerging technologies.",
+  "bio": "I build secure, scalable distributed systems. At Walmart Global Tech, I work on API security and traffic protection for cloud-native services on Azure.",
   "name": "Tesfamichael Adugna",
   "location": "United States",
   "linkedin": "https://www.linkedin.com/in/tesfamichaeladugna/",
-  "title": "Software Engineer",
+  "title": "Senior Software Engineer",
   "skills": [
+    "Go",
+    "TypeScript",
+    "API Security",
+    "Azure Kubernetes Service",
+    "Terraform",
     "Java",
     "Python",
     "C++",
@@ -31,11 +36,30 @@
   ],
   "experience": [
     {
+      "company": "Walmart Global Tech",
+      "position": "Senior Software Engineer",
+      "date": "Mar 2025 – Present",
+      "responsibilities": [
+        "Designed and implemented secure API ingress on Azure using Go, enforcing authentication, authorization, and traffic protection across distributed microservices.",
+        "Built bot detection and abuse prevention systems to identify malicious traffic patterns and reduce automated attacks on public APIs.",
+        "Developed distributed rate-limiting services with Go and Redis to prevent overload and keep services reliable.",
+        "Deployed and managed secure, scalable microservices on Azure Kubernetes Service.",
+        "Built secure data workflows with Azure SQL and Redis caching to improve performance."
+      ],
+      "technologies": [
+        "Go",
+        "Azure",
+        "Azure Kubernetes Service",
+        "Azure SQL",
+        "Redis"
+      ]
+    },
+    {
       "company": "Kitestring Technical Services",
       "Client": "Walmart Global Tech",
       "location": "Arkansas, USA",
       "position": "Software Engineer",
-      "date": "2023 to 2025",
+      "date": "Jan 2023 – Feb 2025",
       "responsibilities": [
         "Designed and developed scalable microservices using Java, Typescript, Spring Boot, and NestJS.",
         "Deployed and managed microservices across Azure and AWS environments.",
@@ -50,7 +74,7 @@
         "Kubernetes",
         "Java",
         "Spring Boot",
-        "RestJS",
+        "NestJS",
         "Jenkins",
         "Jira",
         "GitHub",
@@ -58,7 +82,7 @@
         "Apache Kafka",
         "Azure",
         "Splunk",
-        "Graphana",
+        "Grafana",
         "Kafka stream",
         "cosmos DB",
         "maria DB",
@@ -73,7 +97,7 @@
       "company": "NTT DATA",
       "location": "Pisa, Italy",
       "position": "Software Engineer",
-      "date": "2020-2022",
+      "date": "Jun 2020 – Feb 2022",
       "responsibilities": [
         "Spearheaded backend software development, integration, documentation, testing, and deployment.",
         "Led the development of two major projects for telecom companies, delivering on time despite tight deadlines.",

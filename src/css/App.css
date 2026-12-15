@@ -1,123 +1,177 @@
-/* Add your CSS styles here */
-body {
-  font-family: 'Arial', sans-serif;
-  margin: 0;
-  padding: 0;
+:root {
+    color-scheme: dark;
+    --background: #0d1313;
+    --surface: #131e1d;
+    --line: #2b3c39;
+    --text: #f4f3e9;
+    --muted: #a9bab5;
+    --accent: #c7ed9e;
+    --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
 
-header {
-  background-color: #333;
-  color: white;
-  padding: 1rem;
-  text-align: center;
-}
+*, *::before, *::after { box-sizing: border-box; }
+body { background: var(--background); color: var(--text); }
+a { color: inherit; }
+button, input, textarea { font: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+h1, h2, p { margin: 0; }
 
-nav {
-  display: flex;
-  justify-content: center;
-  margin-top: 1rem;
+.site { display: flex; flex-direction: column; min-height: 100vh; }
+.site-width { width: min(1160px, calc(100% - 64px)); margin-inline: auto; }
+.site-main { flex: 1; }
+.site-header, .site-footer { border-color: var(--line); border-style: solid; border-width: 0 0 1px; }
+.header-inner, .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.header-inner { min-height: 82px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 650; white-space: nowrap; text-decoration: none; }
+.monogram {
+    display: grid;
+    place-items: center;
+    width: 37px;
+    height: 37px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    color: var(--accent);
+    background: var(--surface);
+    font: 700 .83rem var(--mono);
 }
-
-nav a {
-  margin: 0 1rem;
-  color: white;
-  text-decoration: none;
+.site-header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 23px; }
+.site-header nav a, .site-footer a {
+    padding-block: 8px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .89rem;
 }
+.site-header nav a:hover, .site-header nav .active, .site-footer a:hover { color: var(--accent); }
 
-section {
-  margin: 2rem;
+.hero {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    gap: clamp(30px, 6vw, 90px);
+    padding-block: clamp(55px, 10vw, 130px) clamp(48px, 7vw, 86px);
 }
-
-ul {
-  list-style-type: none;
-  padding: 0;
+.eyebrow {
+    color: var(--accent);
+    text-transform: uppercase;
+    font: 600 .76rem/1.5 var(--mono);
+    letter-spacing: .12em;
 }
-
-li {
-  margin-bottom: 0.5rem;
+.hero h1, .page h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    letter-spacing: -.065em;
 }
-
-.blog-container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 20px;
-  background-color: #fff;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+.hero h1 { font-size: clamp(3.7rem, 7.7vw, 7rem); line-height: .98; margin: 20px 0 24px; }
+.hero h1 em { color: var(--accent); font-weight: inherit; }
+.hero-intro { max-width: 48ch; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.15rem); line-height: 1.75; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+.button, .contact-form button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px 17px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: .9rem;
+    font-weight: 650;
+    text-decoration: none;
 }
+.button-primary, .contact-form button { background: var(--accent); border-color: var(--accent); color: #172414; }
+.button-primary:hover, .contact-form button:hover { background: #dcf7be; }
+.button-secondary:hover { color: var(--accent); border-color: var(--accent); }
 
-.blog-title {
-  font-size: 2em;
-  color: #333;
-  margin-bottom: 1em;
+.role-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 366px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(22px, 4vw, 34px);
+    border: 1px solid #3b5147;
+    border-radius: 18px;
+    isolation: isolate;
+    background: radial-gradient(ellipse at 73% 25%, #264f3c 0%, #172b24 48%, #131e1d 78%);
 }
-
-.blog-section {
-  margin-bottom: 2em;
+.role-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background-image: linear-gradient(#c7ed9e15 1px, transparent 1px), linear-gradient(90deg, #c7ed9e15 1px, transparent 1px);
+    background-size: 27px 27px;
+    mask-image: linear-gradient(black, transparent 83%);
 }
-
-.blog-subtitle {
-  font-size: 1.5em;
-  color: #555;
-  margin-bottom: 0.5em;
+.role-label { display: flex; align-items: center; gap: 9px; }
+.role-label span { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 12px #c7ed9e70; }
+.role-art { position: absolute; top: 40%; right: 27%; width: 0; height: 0; z-index: -1; }
+.role-art span {
+    position: absolute;
+    width: 10px;
+    height: 37px;
+    left: -5px;
+    top: -18px;
+    border-radius: 10px;
+    background: var(--accent);
+    transform: rotate(var(--angle)) translateY(-38px);
+    box-shadow: 0 0 22px #c7ed9e44;
 }
+.role-art span:nth-child(1) { --angle: 0deg; }
+.role-art span:nth-child(2) { --angle: 60deg; }
+.role-art span:nth-child(3) { --angle: 120deg; }
+.role-art span:nth-child(4) { --angle: 180deg; }
+.role-art span:nth-child(5) { --angle: 240deg; }
+.role-art span:nth-child(6) { --angle: 300deg; }
+.role-details h2 { font: 400 clamp(1.85rem, 3.4vw, 2.8rem)/1.1 var(--serif); letter-spacing: -.04em; margin-bottom: 8px; }
+.role-details p { color: var(--muted); }
+.role-details .role-date { font: .79rem var(--mono); color: var(--accent); margin-top: 18px; }
 
-.blog-content {
-  font-size: 1em;
-  line-height: 1.6;
-  color: #666;
+.focus-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); margin-bottom: 52px; }
+.focus-grid div { padding: 24px 18px 0 0; }
+.focus-grid div + div { border-left: 1px solid var(--line); padding-left: 24px; }
+.focus-grid h2 { font-size: 1rem; margin-bottom: 7px; }
+.focus-grid p { color: var(--muted); font-size: .9rem; line-height: 1.6; }
+
+.page { padding-block: clamp(48px, 8vw, 92px); }
+.page h1 { font-size: clamp(2.8rem, 6vw, 5.3rem); line-height: 1.02; margin-bottom: 36px; }
+.job {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) 3fr;
+    gap: 24px;
+    border-top: 1px solid var(--line);
+    padding: 32px 0;
 }
-/* Style for the dropdown button */
-.dropbtn {
-  background-color: #333;
-  color: white;
-  padding: 0;
-  font-size: 16px;
-  border: none;
-  cursor: pointer;
+.job:last-child { border-bottom: 1px solid var(--line); }
+.job-meta p + p, .muted { color: var(--muted); margin-top: 7px; }
+.job h2, .education-card h2 { font: 400 clamp(1.45rem, 3vw, 2.2rem)/1.15 var(--serif); margin-bottom: 7px; }
+.company { color: var(--accent); }
+.responsibilities { padding-left: 1.15em; color: var(--muted); line-height: 1.65; }
+.responsibilities li + li { margin-top: 7px; }
+.responsibilities li::marker { color: var(--accent); }
+.tags, .skills-grid { list-style: none; padding: 0; margin: 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.tags li, .skills-grid li, .education-card { border: 1px solid var(--line); background: var(--surface); border-radius: 9px; }
+.tags li { padding: 5px 9px; font-size: .8rem; }
+.skills-grid, .education-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 14px; }
+.skills-grid li, .education-card { padding: 20px; }
+.education-card p { line-height: 1.6; }
+
+.site-footer { border-width: 1px 0 0; }
+.footer-inner { min-height: 70px; color: var(--muted); font-size: .86rem; }
+
+@media (max-width: 850px) {
+    .header-inner { align-items: flex-start; flex-direction: column; gap: 12px; padding-block: 16px; }
+    .hero { grid-template-columns: 1fr; }
+    .role-card { min-height: 300px; }
+    .hero h1 { font-size: clamp(3rem, 11vw, 6.5rem); }
 }
-
-/* Align dropdown to the right, with some space */
-.dropdown {
-  margin-left: auto;
-  margin-right: 20px; /* Adjust this value as needed */
-  position: relative;
-  display: inline-block;
+@media (max-width: 540px) {
+    .site-width { width: calc(100% - 36px); }
+    .site-header nav { gap: 0 17px; }
+    .focus-grid, .job { grid-template-columns: 1fr; }
+    .focus-grid div, .focus-grid div + div { border-left: 0; padding: 16px 0; }
+    .focus-grid div + div { border-top: 1px solid var(--line); }
+    .job { gap: 14px; }
 }
-
-/* Dropdown Content (Hidden by Default) */
-.dropdown-content {
-  display: none;
-  position: absolute;
-  right: 0; /* Aligns the dropdown content to the right of the dropdown button */
-  background-color: #f9f9f9;
-  min-width: 160px;
-  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-  z-index: 1;
-}
-
-/* Links inside the dropdown */
-.dropdown-content a {
-  color: black;
-  padding: 12px 16px;
-  text-decoration: none;
-  display: block;
-}
-
-/* Show the dropdown menu on hover */
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-
-/* Change color of dropdown links on hover */
-.dropdown-content a:hover {background-color: #f1f1f1}
-
-/* Optional: Show the dropdown menu when clicked */
-.dropdown-clicked .dropdown-content {
-  display: block;
-}
-
-/* Change the background color of the dropdown button when the dropdown content is shown */
-.dropdown-clicked .dropbtn {
-  background-color: #3e8e41;
-}
-

@@ -1,0 +1,11 @@
+.blog-container { max-width: 840px; }
+.blog-architecture-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 28px;
+    border-radius: 12px;
+}
+.blog-section + .blog-section { margin-top: 30px; }
+.blog-subtitle { font: 400 1.65rem/1.2 var(--serif); margin-bottom: 10px; }
+.blog-content { color: var(--muted); line-height: 1.75; }
