@@ -1,19 +1,93 @@
-/* Experience.css */
+.experience-list {
+    display: grid;
+    gap: 18px;
+}
 
-.experience-item {
+.experience-card {
+    padding: 26px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.job-header {
     display: flex;
-    align-items: center;
-    margin-bottom: 20px;
+    justify-content: space-between;
+    gap: 18px;
+    align-items: flex-start;
 }
 
-.timeline {
-    width: 2px;
-    height: 100%;
-    background-color: #333;
-    margin-right: 20px;
+.job-header h2 {
+    margin: 0;
+    font-size: 1.45rem;
+    line-height: 1.2;
 }
 
-.content {
-    flex-grow: 1;
+.job-header p,
+.job-location {
+    margin: 8px 0 0;
+    color: var(--muted);
 }
 
+.job-header span {
+    flex: 0 0 auto;
+    padding: 7px 10px;
+    border-radius: 8px;
+    background: #fff3ec;
+    color: #9c4a24;
+    font-size: 0.9rem;
+    font-weight: 900;
+}
+
+.experience-card ul {
+    display: grid;
+    gap: 10px;
+    margin: 22px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.experience-card li {
+    position: relative;
+    padding-left: 20px;
+    color: var(--text);
+    line-height: 1.62;
+}
+
+.experience-card li::before {
+    position: absolute;
+    top: 0.68em;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    content: "";
+}
+
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-list span {
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #f8fafc;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+@media (max-width: 640px) {
+    .experience-card {
+        padding: 20px;
+    }
+
+    .job-header {
+        flex-direction: column;
+    }
+}
