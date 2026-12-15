@@ -14,6 +14,7 @@ export default function About({ data }) {
                     <div className="hero-actions">
                         <Link to="/experience" className="button button-primary">View experience <span aria-hidden="true">↗</span></Link>
                         <a href={data.linkedin} className="button button-secondary">LinkedIn <span aria-hidden="true">↗</span></a>
+                        <a href={data.github} className="button button-secondary">GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
                 <aside className="role-card" aria-labelledby="current-company">

@@ -27,10 +27,6 @@
 }
 
 .skills-credentials {
-    display: grid;
-    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
-    align-items: start;
-    gap: clamp(30px, 6vw, 76px);
     margin-top: clamp(42px, 7vw, 76px);
     padding-top: clamp(30px, 4vw, 48px);
     border-top: 1px solid var(--line);
@@ -42,6 +38,7 @@
 }
 
 .certification-list {
+    max-width: 760px;
     margin: 18px 0 0;
     padding: 0;
     list-style: none;
@@ -60,19 +57,6 @@
 .certification-name { font-weight: 600; }
 .certification-issuer { color: var(--muted); font-size: .9rem; }
 
-.github-card {
-    background: radial-gradient(ellipse at top right, #264f3c, var(--surface) 75%);
-    border: 1px solid #3b5147;
-    border-radius: 14px;
-    padding: clamp(22px, 4vw, 36px);
-}
-
-.github-card p {
-    margin: 10px 0 24px;
-    color: var(--muted);
-    font: .9rem/1.5 var(--mono);
-}
-
 @media (max-width: 650px) {
-    .skill-groups, .skills-credentials { grid-template-columns: 1fr; }
+    .skill-groups { grid-template-columns: 1fr; }
 }
