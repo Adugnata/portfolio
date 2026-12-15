@@ -185,11 +185,19 @@
       "location": "Addis Ababa, Ethiopia"
     },
     {
-      "degree": "Bachelor of Arts in Business Administration and Information Systems",
+      "degree": "Business Administration and Information Systems, B.A.",
       "school": "Addis Ababa University",
       "location": "Addis Ababa, Ethiopia"
     }
   ],
+  "research": {
+    "title": "Epidemic Model Quantification in Stochastic Network",
+    "institution": "University of Pisa",
+    "year": "2019",
+    "advisors": "Laura Ricci and Giulio Rossetti",
+    "summary": "I used supervised machine learning to study how epidemic simulations differed across six stochastic network configurations. I applied decision-tree classification, evaluated performance with the F1 score, and compared simulated distributions using Kullback–Leibler divergence.",
+    "url": "https://etd.adm.unipi.it/t/etd-01312020-141017/"
+  },
   "blog": {
     "title": "A Journey Through AWS and Modern Web Development",
     "sections": [

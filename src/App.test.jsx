@@ -21,7 +21,7 @@ test('shows the current Walmart role and links to its experience details', async
 
     await userEvent.click(screen.getByRole('link', { name: 'View experience' }));
 
-    expect(await screen.findByRole('heading', { name: 'Experience' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Recent Experience' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Senior Software Engineer' })).toBeInTheDocument();
     expect(screen.getByText(/distributed rate-limiting services with Go and Redis/i)).toBeInTheDocument();
     expect(screen.getByText('Jan 2023 – Feb 2025')).toBeInTheDocument();

@@ -3,7 +3,7 @@ import React from 'react';
 export default function Experience({ experience }) {
     return (
         <section className="page">
-            <h1>Experience</h1>
+            <h1>Recent Experience</h1>
             <div className="timeline">
                 {experience.map(job => (
                     <article className="job" key={job.company}>

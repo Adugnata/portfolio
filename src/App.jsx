@@ -22,7 +22,7 @@ export default function App() {
                         <Route path="/about" element={<About data={data} />} />
                         <Route path="/skills" element={<Skills groups={data.skills} certifications={data.certifications} github={data.github} />} />
                         <Route path="/experience" element={<Experience experience={data.experience} />} />
-                        <Route path="/education" element={<Education education={data.education} />} />
+                        <Route path="/education" element={<Education education={data.education} research={data.research} />} />
                         <Route path="/contactMe" element={
                             <section className="page contact-page">
                                 <h1>Contact</h1>
