@@ -4,35 +4,80 @@
   "location": "United States",
   "linkedin": "https://www.linkedin.com/in/tesfamichaeladugna/",
   "title": "Senior Software Engineer",
+  "github": "https://github.com/Adugnata",
   "skills": [
-    "Go",
-    "TypeScript",
-    "API Security",
-    "Azure Kubernetes Service",
-    "Terraform",
-    "Java",
-    "Python",
-    "C++",
-    "JavaScript",
-    "NestJS",
-    "Spring Boot",
-    "React",
-    "Cosmos DB",
-    "Maria DB",
-    "Oracle",
-    "MySQL",
-    "MongoDB",
-    "Redis",
-    "AWS",
-    "GCP",
-    "Azure",
-    "Kubernetes",
-    "Docker",
-    "Jenkins",
-    "Jira",
-    "SVN",
-    "Git",
-    "Kafka"
+    {
+      "title": "Languages & frameworks",
+      "items": [
+        "Go",
+        "Java",
+        "Python",
+        "TypeScript",
+        "C++",
+        "JavaScript",
+        "Spring Boot",
+        "NestJS",
+        "React"
+      ]
+    },
+    {
+      "title": "Cloud & DevOps",
+      "items": [
+        "Azure",
+        "AWS",
+        "GCP",
+        "Azure Kubernetes Service",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "Jenkins",
+        "Git",
+        "SVN",
+        "Jira"
+      ]
+    },
+    {
+      "title": "Distributed systems & security",
+      "items": [
+        "Microservices",
+        "API Security",
+        "Bot Detection",
+        "Distributed Rate Limiting",
+        "OAuth 2.0",
+        "JWT"
+      ]
+    },
+    {
+      "title": "Data & messaging",
+      "items": [
+        "Apache Kafka",
+        "Redis",
+        "Azure SQL",
+        "Azure Cosmos DB",
+        "MariaDB",
+        "Oracle Database",
+        "MySQL",
+        "MongoDB"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AWS Solutions Architect",
+      "issuer": "Amazon Web Services"
+    },
+    {
+      "title": "OCI Architect",
+      "issuer": "Oracle"
+    },
+    {
+      "title": "Terraform Associate",
+      "issuer": "HashiCorp"
+    },
+    {
+      "title": "OCI AI/GenAI Certifications",
+      "issuer": "Oracle"
+    }
   ],
   "experience": [
     {
@@ -136,6 +181,11 @@
     },
     {
       "degree": "Computer Science, B.Sc",
+      "school": "Addis Ababa University",
+      "location": "Addis Ababa, Ethiopia"
+    },
+    {
+      "degree": "Bachelor of Arts in Business Administration and Information Systems",
       "school": "Addis Ababa University",
       "location": "Addis Ababa, Ethiopia"
     }

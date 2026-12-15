@@ -20,7 +20,7 @@ export default function App() {
                     <Routes>
                         <Route path="/" element={<About data={data} />} />
                         <Route path="/about" element={<About data={data} />} />
-                        <Route path="/skills" element={<Skills skills={data.skills} />} />
+                        <Route path="/skills" element={<Skills groups={data.skills} certifications={data.certifications} github={data.github} />} />
                         <Route path="/experience" element={<Experience experience={data.experience} />} />
                         <Route path="/education" element={<Education education={data.education} />} />
                         <Route path="/contactMe" element={

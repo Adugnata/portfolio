@@ -1,27 +1,78 @@
-.skills-container {
+.skill-groups {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
 }
 
-.skill-item {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 58px;
-    padding: 12px 14px;
-    border: 1px solid var(--line);
-    border-radius: 8px;
+.skill-group {
     background: var(--surface);
-    color: var(--text);
-    font-weight: 800;
-    text-align: center;
-    box-shadow: 0 10px 22px rgba(23, 32, 51, 0.06);
-    transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: clamp(19px, 3vw, 30px);
 }
 
-.skill-item:hover {
-    border-color: rgba(15, 159, 143, 0.55);
-    box-shadow: 0 16px 30px rgba(15, 159, 143, 0.12);
-    transform: translateY(-2px);
+.skill-group h2 {
+    font: 400 clamp(1.4rem, 2.6vw, 1.9rem)/1.15 var(--serif);
+    margin-bottom: 18px;
+}
+
+.skill-group .tags {
+    gap: 8px;
+}
+
+.skill-group .tags li {
+    background: var(--background);
+    color: var(--muted);
+    padding: 6px 10px;
+}
+
+.skills-credentials {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(30px, 6vw, 76px);
+    margin-top: clamp(42px, 7vw, 76px);
+    padding-top: clamp(30px, 4vw, 48px);
+    border-top: 1px solid var(--line);
+}
+
+.skills-credentials h2 {
+    font: 400 clamp(1.9rem, 4vw, 2.6rem)/1.1 var(--serif);
+    letter-spacing: -.04em;
+}
+
+.certification-list {
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.certification-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 20px;
+    padding-block: 14px;
+    border-bottom: 1px solid var(--line);
+}
+
+.certification-name { font-weight: 600; }
+.certification-issuer { color: var(--muted); font-size: .9rem; }
+
+.github-card {
+    background: radial-gradient(ellipse at top right, #264f3c, var(--surface) 75%);
+    border: 1px solid #3b5147;
+    border-radius: 14px;
+    padding: clamp(22px, 4vw, 36px);
+}
+
+.github-card p {
+    margin: 10px 0 24px;
+    color: var(--muted);
+    font: .9rem/1.5 var(--mono);
+}
+
+@media (max-width: 650px) {
+    .skill-groups, .skills-credentials { grid-template-columns: 1fr; }
 }
