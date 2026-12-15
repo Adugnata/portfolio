@@ -1,11 +1,11 @@
 :root {
-    color-scheme: dark;
-    --background: #0d1313;
-    --surface: #131e1d;
-    --line: #2b3c39;
-    --text: #f4f3e9;
-    --muted: #a9bab5;
-    --accent: #c7ed9e;
+    color-scheme: light;
+    --background: #f8f6ef;
+    --surface: #fffdf7;
+    --line: #d8ddd1;
+    --text: #222c25;
+    --muted: #536258;
+    --accent: #345640;
     --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
     --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
@@ -78,8 +78,8 @@ h1, h2, p { margin: 0; }
     font-weight: 650;
     text-decoration: none;
 }
-.button-primary, .contact-form button { background: var(--accent); border-color: var(--accent); color: #172414; }
-.button-primary:hover, .contact-form button:hover { background: #dcf7be; }
+.button-primary, .contact-form button { background: var(--accent); border-color: var(--accent); color: #fffdf7; }
+.button-primary:hover, .contact-form button:hover { background: #264632; border-color: #264632; }
 .button-secondary:hover { color: var(--accent); border-color: var(--accent); }
 
 .role-card {
@@ -90,22 +90,22 @@ h1, h2, p { margin: 0; }
     flex-direction: column;
     justify-content: space-between;
     padding: clamp(22px, 4vw, 34px);
-    border: 1px solid #3b5147;
+    border: 1px solid #c6d2be;
     border-radius: 18px;
     isolation: isolate;
-    background: radial-gradient(ellipse at 73% 25%, #264f3c 0%, #172b24 48%, #131e1d 78%);
+    background: radial-gradient(ellipse at 73% 25%, #d4e4c9 0%, #e5eddd 50%, #f0f2e9 94%);
 }
 .role-card::before {
     content: "";
     position: absolute;
     z-index: -1;
     inset: 0;
-    background-image: linear-gradient(#c7ed9e15 1px, transparent 1px), linear-gradient(90deg, #c7ed9e15 1px, transparent 1px);
+    background-image: linear-gradient(#34564016 1px, transparent 1px), linear-gradient(90deg, #34564016 1px, transparent 1px);
     background-size: 27px 27px;
     mask-image: linear-gradient(black, transparent 83%);
 }
 .role-label { display: flex; align-items: center; gap: 9px; }
-.role-label span { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 12px #c7ed9e70; }
+.role-label span { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
 .role-art { position: absolute; top: 40%; right: 27%; width: 0; height: 0; z-index: -1; }
 .role-art span {
     position: absolute;
@@ -116,7 +116,6 @@ h1, h2, p { margin: 0; }
     border-radius: 10px;
     background: var(--accent);
     transform: rotate(var(--angle)) translateY(-38px);
-    box-shadow: 0 0 22px #c7ed9e44;
 }
 .role-art span:nth-child(1) { --angle: 0deg; }
 .role-art span:nth-child(2) { --angle: 60deg; }

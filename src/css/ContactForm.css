@@ -16,10 +16,10 @@
     margin-bottom: 8px;
     color: var(--text);
     background: var(--background);
-    border: 1px solid var(--line);
+    border: 1px solid #858f81;
     border-radius: 7px;
 }
 .contact-form textarea { resize: vertical; }
 .contact-form button { justify-self: start; cursor: pointer; }
-.contact-form .error { color: #ffb8ac; }
+.contact-form .error { color: #a3342e; }
 .contact-form .success { color: var(--accent); }
