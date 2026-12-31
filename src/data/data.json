@@ -1,95 +1,130 @@
 {
-  "bio": "I build secure, scalable distributed systems. At Walmart Global Tech, I work on API security and traffic protection for cloud-native services on Azure.",
+  "bio": "I build microservices and distributed systems for retail, telecommunications, and banking. My interests include cloud architecture, cybersecurity, and machine learning.",
   "name": "Tesfamichael Adugna",
   "location": "United States",
   "linkedin": "https://www.linkedin.com/in/tesfamichaeladugna/",
-  "title": "Senior Software Engineer",
+  "title": "Sr. Software Engineer",
   "github": "https://github.com/Adugnata",
   "skills": [
     {
-      "title": "Languages & frameworks",
-      "items": [
+      "title": "Backend engineering",
+      "highlight": true,
+      "summary": "I build APIs in Go and develop microservices in Java and TypeScript. I also migrated Java services from JDK 8 to 17.",
+      "tools": [
         "Go",
+        "Fiber",
         "Java",
-        "Python",
-        "TypeScript",
-        "C++",
-        "JavaScript",
         "Spring Boot",
-        "NestJS",
-        "React"
+        "TypeScript",
+        "NestJS"
       ]
     },
     {
-      "title": "Cloud & DevOps",
-      "items": [
-        "Azure",
-        "AWS",
-        "GCP",
-        "Azure Kubernetes Service",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "Jenkins",
-        "Git",
-        "SVN",
-        "Jira"
-      ]
-    },
-    {
-      "title": "Distributed systems & security",
-      "items": [
-        "Microservices",
-        "API Security",
-        "Bot Detection",
-        "Distributed Rate Limiting",
+      "title": "API security",
+      "summary": "I built authentication and authorization checks for incoming API requests on Azure. I also developed bot detection and distributed rate limiting to protect public endpoints.",
+      "tools": [
+        "Go",
+        "Redis",
         "OAuth 2.0",
         "JWT"
       ]
     },
     {
-      "title": "Data & messaging",
-      "items": [
+      "title": "Distributed systems",
+      "highlight": true,
+      "summary": "I connected services through Kafka event streams and used Apache Camel to route messages between applications.",
+      "tools": [
         "Apache Kafka",
-        "Redis",
+        "Kafka Streams",
+        "Apache Camel"
+      ]
+    },
+    {
+      "title": "Cloud infrastructure",
+      "highlight": true,
+      "summary": "I deploy services to Kubernetes and automate releases with Jenkins. My work spans Azure, AWS and Google Cloud.",
+      "tools": [
+        "Azure Kubernetes Service",
+        "Docker",
+        "Terraform",
+        "Jenkins"
+      ]
+    },
+    {
+      "title": "Data storage",
+      "summary": "I built data workflows with Azure SQL and used Redis to cache frequently requested data.",
+      "tools": [
         "Azure SQL",
-        "Azure Cosmos DB",
-        "MariaDB",
+        "Redis",
+        "Cosmos DB",
         "Oracle Database",
-        "MySQL",
+        "MariaDB",
         "MongoDB"
+      ]
+    },
+    {
+      "title": "Machine learning & data science",
+      "highlight": true,
+      "summary": "For my graduate research, I trained models to compare how epidemics spread across simulated networks.",
+      "tools": [
+        "Python",
+        "scikit-learn",
+        "pandas",
+        "NetworkX",
+        "Random forests"
       ]
     }
   ],
   "certifications": [
     {
-      "title": "AWS Solutions Architect",
-      "issuer": "Amazon Web Services"
+      "issuer": "Amazon Web Services",
+      "credentials": [
+        {
+          "title": "AWS Certified Solutions Architect – Associate",
+          "dates": "Jul 2025 – Jul 2028"
+        }
+      ]
     },
     {
-      "title": "OCI Architect",
-      "issuer": "Oracle"
+      "issuer": "Oracle",
+      "credentials": [
+        {
+          "title": "Oracle Cloud Infrastructure 2025 Certified Architect Associate",
+          "dates": "Sep 2025 – Sep 2027"
+        },
+        {
+          "title": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+          "dates": "Aug 2025 – Aug 2027"
+        },
+        {
+          "title": "Oracle Cloud Infrastructure 2025 Certified Data Science Professional",
+          "dates": "Sep 2025 – Sep 2027"
+        },
+        {
+          "title": "Oracle Cloud Infrastructure 2025 Certified Generative AI Professional",
+          "dates": "Sep 2025 – Sep 2027"
+        }
+      ]
     },
     {
-      "title": "Terraform Associate",
-      "issuer": "HashiCorp"
-    },
-    {
-      "title": "OCI AI/GenAI Certifications",
-      "issuer": "Oracle"
+      "issuer": "HashiCorp",
+      "credentials": [
+        {
+          "title": "Terraform Associate"
+        }
+      ]
     }
   ],
   "experience": [
     {
       "company": "Walmart Global Tech",
       "position": "Senior Software Engineer",
-      "date": "Mar 2025 – Present",
+      "date": "Mar 2026 – Present",
+      "location": "Herndon, Virginia",
       "responsibilities": [
-        "Designed and implemented secure API ingress on Azure using Go, enforcing authentication, authorization, and traffic protection across distributed microservices.",
-        "Built bot detection and abuse prevention systems to identify malicious traffic patterns and reduce automated attacks on public APIs.",
-        "Developed distributed rate-limiting services with Go and Redis to prevent overload and keep services reliable.",
-        "Deployed and managed secure, scalable microservices on Azure Kubernetes Service.",
-        "Built secure data workflows with Azure SQL and Redis caching to improve performance."
+        "Built the API ingress layer in Go on Azure to authenticate requests and enforce access rules across microservices.",
+        "Developed bot detection and distributed rate-limiting services with Go and Redis to protect public APIs from automated abuse and overload.",
+        "Deployed services on Azure Kubernetes Service and built data workflows with Azure SQL and Redis."
       ],
       "technologies": [
         "Go",
@@ -106,36 +141,20 @@
       "position": "Software Engineer",
       "date": "Jan 2023 – Feb 2025",
       "responsibilities": [
-        "Designed and developed scalable microservices using Java, Typescript, Spring Boot, and NestJS.",
-        "Deployed and managed microservices across Azure and AWS environments.",
-        "Implemented routing with Apache Camel to streamline message flow.",
-        "Conducted unit and load testing, integrating Mockito, JUnit, and performance optimizations.",
-        "Connected microservices to Kafka for real-time data streaming and messaging.",
-        "Automated CI/CD pipelines with Jenkins, ensuring seamless deployments.",
-        "Migrated multiple services from JDK 8 to JDK 17, improving performance and security.",
-        "Utilized SonarQube to identify code smells and enhance test coverage."
+        "Built Java and TypeScript services with Spring Boot and NestJS and deployed them on Azure and AWS.",
+        "Connected services through Kafka event streams and routed messages with Apache Camel.",
+        "Migrated services from JDK 8 to 17 and automated builds and deployments with Jenkins.",
+        "Wrote unit tests with JUnit and Mockito, ran load tests and used SonarQube to identify gaps in test coverage."
       ],
       "technologies": [
-        "Kubernetes",
         "Java",
+        "TypeScript",
         "Spring Boot",
         "NestJS",
-        "Jenkins",
-        "Jira",
-        "GitHub",
-        "SQL",
         "Apache Kafka",
-        "Azure",
-        "Splunk",
-        "Grafana",
-        "Kafka stream",
-        "cosmos DB",
-        "maria DB",
-        "Mockito",
-        "JUnit",
-        "Swagger",
-        "Redis",
-        "Terraform"
+        "Kubernetes",
+        "Terraform",
+        "Jenkins"
       ]
     },
     {
@@ -144,86 +163,157 @@
       "position": "Software Engineer",
       "date": "Jun 2020 – Feb 2022",
       "responsibilities": [
-        "Spearheaded backend software development, integration, documentation, testing, and deployment.",
-        "Led the development of two major projects for telecom companies, delivering on time despite tight deadlines.",
-        "Designed and implemented clean, efficient code based on client requirements and specifications.",
-        "Performed troubleshooting, testing, and debugging to ensure high-quality deliveries.",
-        "Upgraded existing software and integrated new software components.",
-        "Deployed and managed microservices on GCP, optimizing performance and cost."
+        "Led backend development for two telecommunications projects, from requirements and integration through testing and deployment.",
+        "Upgraded existing software, integrated new components and troubleshot service issues.",
+        "Deployed and managed microservices on Google Cloud."
       ],
       "technologies": [
-        "Google Anthos",
         "Java",
-        "Kafka",
-        "RedHat",
-        "Oracle Database",
-        "PL/SQL",
-        "Python",
-        "Saga Pattern",
-        "Shell Script",
         "Spring Boot",
         "Spring Cloud",
-        "SVN",
-        "Linux"
+        "Python",
+        "Kafka",
+        "Oracle Database",
+        "Google Anthos"
       ]
     }
   ],
   "education": [
     {
-      "degree": "Computer Science, M.Sc",
       "school": "Maharishi International University",
-      "location": "Fairfield, Iowa, USA"
+      "website": "https://www.miu.edu/",
+      "location": "Fairfield, Iowa, USA",
+      "degrees": [
+        {
+          "title": "Computer Science, MS",
+          "courses": [
+            {
+              "name": "Software Architecture"
+            },
+            {
+              "name": "Enterprise Architecture"
+            },
+            {
+              "name": "Advanced Software Development"
+            },
+            {
+              "name": "Cloud Computing"
+            },
+            {
+              "name": "Algorithms"
+            },
+            {
+              "name": "Database Management Systems"
+            },
+            {
+              "name": "Machine Learning"
+            },
+            {
+              "name": "Web Application Programming"
+            }
+          ]
+        }
+      ]
     },
     {
-      "degree": "Computer Science and Networking, M.Sc",
       "school": "University of Pisa",
-      "location": "Pisa, Italy"
+      "location": "Pisa, Italy",
+      "degrees": [
+        {
+          "title": "Computer Science and Networking, MS",
+          "courses": [
+            {
+              "name": "High Performance Computing",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=37935"
+            },
+            {
+              "name": "Teletraffic Engineering",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=42768"
+            },
+            {
+              "name": "Software Engineering",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=37646"
+            },
+            {
+              "name": "Network Security",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=32691"
+            },
+            {
+              "name": "Distributed Systems: Paradigms and Models",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=37375"
+            },
+            {
+              "name": "Advanced Programming",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=32487"
+            },
+            {
+              "name": "Algorithm Engineering",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=28883"
+            },
+            {
+              "name": "Information Retrieval",
+              "url": "https://esami.unipi.it/esami2/programma.php?pg=ects&c=35772"
+            }
+          ],
+          "hasThesis": true
+        }
+      ],
+      "website": "https://www.unipi.it/en/",
+      "partner": {
+        "school": "Sant’Anna School of Advanced Studies",
+        "website": "https://www.santannapisa.it/en"
+      }
     },
     {
-      "degree": "Computer Science, B.Sc",
       "school": "Addis Ababa University",
-      "location": "Addis Ababa, Ethiopia"
-    },
-    {
-      "degree": "Business Administration and Information Systems, B.A.",
-      "school": "Addis Ababa University",
-      "location": "Addis Ababa, Ethiopia"
+      "website": "https://www.aau.edu.et/",
+      "location": "Addis Ababa, Ethiopia",
+      "degrees": [
+        {
+          "title": "Computer Science, BSc",
+          "honor": "With Great Distinction"
+        },
+        {
+          "title": "Business Administration and Information Systems, BA",
+          "honor": "With Great Distinction"
+        }
+      ]
     }
   ],
   "research": {
     "title": "Epidemic Model Quantification in Stochastic Network",
     "institution": "University of Pisa",
-    "year": "2019",
     "advisors": "Laura Ricci and Giulio Rossetti",
-    "summary": "I used supervised machine learning to study how epidemic simulations differed across six stochastic network configurations. I applied decision-tree classification, evaluated performance with the F1 score, and compared simulated distributions using Kullback–Leibler divergence.",
+    "summary": "For my thesis, I used supervised machine learning to compare how epidemics spread across six simulated network configurations.",
     "url": "https://etd.adm.unipi.it/t/etd-01312020-141017/"
   },
   "blog": {
-    "title": "A Journey Through AWS and Modern Web Development",
+    "title": "How I serve this portfolio on AWS and measure visits",
+    "intro": "When you open this page, CloudFront serves the portfolio. When you move from the blog to the calendar, React can change the view without requesting another HTML page. That distinction matters when I want to understand which pages people visit.",
     "sections": [
       {
-        "subtitle": "",
-        "content": "I'm excited to share the behind-the-scenes of how this blog came to life, highlighting my journey through the world of AWS services and modern web development technologies."
+        "subtitle": "How the site reaches your browser",
+        "content": "I build the React app with Vite and upload the HTML, CSS, JavaScript and images to Amazon S3. Route 53 directs the browser to CloudFront, which serves cached files over HTTPS. When a file is missing from the cache, CloudFront retrieves it from S3."
       },
       {
-        "subtitle": "The Starting Point: Domain Acquisition with Route 53",
-        "content": "My journey began with the acquisition of a domain name through Amazon Route 53. Route 53 is not just a domain registrar; it's also a robust DNS service. This made it an ideal choice for managing the domain and ensuring that it reliably points to the hosted content."
+        "subtitle": "What changes when I deploy",
+        "content": "I upload new assets before updating the HTML that points to them. Vite gives changed files new names based on their contents, so browsers can keep older files cached. After publishing the HTML, I invalidate the CloudFront cache so visitors can pick up the new release."
       },
       {
-        "subtitle": "Building a Scalable, Secure Infrastructure",
-        "content": "To ensure fast and secure delivery of my blog's content, I utilized Amazon CloudFront. This content delivery network (CDN) service seamlessly integrates with other AWS services, providing low latency and high data transfer speeds for my blog. Security is paramount, especially when running a website accessible to the public. That's where AWS Certificate Manager comes in. By creating a free SSL/TLS certificate, I was able to establish a secure, encrypted connection for my blog, reassuring visitors of their privacy and security. Amazon S3 (Simple Storage Service) serves as the backbone for hosting my static website. Known for its durability, scalability, and performance, S3 made it straightforward to store and retrieve any amount of data, at any time."
+        "subtitle": "How I count visits with Google Analytics 4",
+        "content": "The production build loads the Google tag (gtag.js) asynchronously when a valid measurement ID is configured. The tag runs in the visitor’s browser and sends events directly to Google Analytics 4 (GA4). A visitor can still use the portfolio if the tag is blocked, so the reports may miss some visits."
       },
       {
-        "subtitle": "The Tech Stack: React, CSS, and HTML",
-        "content": "For the front-end development, I chose the React framework for its efficiency and flexibility in building interactive UIs. React, combined with traditional HTML and CSS, allowed me to create a visually appealing and responsive design that aligns with modern web standards."
+        "subtitle": "Counting navigation within React",
+        "content": "React Router updates the browser history as visitors move between views. For GA4 to count those changes as page views, its Enhanced Measurement settings need to include browser history changes. The app leaves this to GA4 to avoid counting the same navigation twice."
       },
       {
-        "subtitle": "Interactive Contact Form: API Gateway, Lambda, and SES",
-        "content": "A key feature of my blog is the 'Contact Me' form, enabling visitors to reach out directly. This was implemented using a combination of AWS services: API Gateway handles the HTTP requests from the contact form, acting as a gatekeeper that ensures secure and controlled access to backend services. Upon form submission, AWS Lambda is triggered. This serverless compute service runs the backend code, processing the form data without the need for provisioning or managing servers. Finally, the processed data is forwarded to my email address using Amazon SES. This scalable email service ensures that I receive visitor messages reliably."
+        "subtitle": "Where the reports live",
+        "content": "I review traffic and engagement in Google Analytics. Access to reports is managed there. The portfolio contains no reporting dashboard or credentials for reading analytics data."
       },
       {
-        "subtitle": "Conclusion",
-        "content": "Building this blog has been an enriching experience, allowing me to delve deep into AWS services and modern web development practices. Each AWS service played a critical role in the blog's infrastructure, providing scalability, security, and efficiency. Coupled with the power of React, CSS, and HTML, I was able to craft a dynamic and responsive blog that I'm proud to share with the world. Stay tuned for more posts where I'll dive deeper into each component of this setup, sharing insights and tips for aspiring web developers and AWS enthusiasts!"
+        "subtitle": "What happened to the contact form?",
+        "content": "An earlier version sent form submissions through API Gateway, Lambda and Amazon SES. I removed the form and now link to LinkedIn from the homepage. Those services are outside the current visitor and analytics flows."
       }
     ]
   }

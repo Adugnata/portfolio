@@ -1,30 +1,55 @@
 import React from 'react';
+import '../css/Skills.css';
+import '../css/Education.css';
 
 export default function Education({ education, research }) {
     return (
-        <section className="page">
-            <h1>Education</h1>
-            <div className="education-grid">
-                {education.map(degree => (
-                    <article className="education-card" key={degree.degree}>
-                        <h2>{degree.degree}</h2>
-                        <p>{degree.school}</p>
-                        <p className="muted">{degree.location}</p>
-                    </article>
-                ))}
-            </div>
-            <section className="academic-research" aria-labelledby="research-title">
-                <h2 id="research-title">Research</h2>
-                <article className="research-card">
-                    <p className="eyebrow">Master’s thesis · {research.institution} · {research.year}</p>
-                    <h3>{research.title}</h3>
-                    <p className="research-summary">{research.summary}</p>
-                    <p>Advised by {research.advisors}</p>
-                    <a className="button button-secondary" href={research.url}>
-                        View thesis in the university repository <span aria-hidden="true">↗</span>
-                    </a>
-                </article>
-            </section>
+        <section className="page engineering-page" aria-labelledby="education-title">
+            <h1 id="education-title">Education</h1>
+            {education.map(({ school, website, partner, location, degrees }) => (
+                <section className="engineering-row" key={school}>
+                    <div>
+                        <h2 className="school-name">
+                            {website ? <a href={website}>{school}</a> : school}
+                            {partner && (
+                                <>
+                                    <span> and </span>
+                                    <a href={partner.website}>{partner.school}</a>
+                                </>
+                            )}
+                        </h2>
+                        <p className="school-location">{location}</p>
+                    </div>
+                    <div>
+                        {degrees.map(({ title, courses, honor, hasThesis }) => (
+                            <article key={title} className="degree">
+                                <h3>{title}</h3>
+                                {partner && <p className="joint-degree">Joint master’s degree</p>}
+                                {honor && <p className="degree-honor">{honor}</p>}
+                                {courses && (
+                                    <div className="coursework">
+                                        <h4>Selected coursework</h4>
+                                        <ul>
+                                            {courses.map(({ name, url }) => (
+                                                <li key={name}>{url ? <a href={url}>{name}</a> : name}</li>
+                                            ))}
+                                        </ul>
+                                    </div>
+                                )}
+                                {hasThesis && (
+                                    <div className="thesis">
+                                        <a href={research.url} className="work-link">
+                                            {research.title} <span aria-hidden="true">↗</span>
+                                        </a>
+                                        <p>{research.summary}</p>
+                                        <p className="thesis-advisors">Advised by {research.advisors}</p>
+                                    </div>
+                                )}
+                            </article>
+                        ))}
+                    </div>
+                </section>
+            ))}
         </section>
     );
 }

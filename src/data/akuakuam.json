@@ -1,0 +1,1024 @@
+[
+  {
+    "title": "Meskerem",
+    "am": "መስከረም",
+    "items": [
+      {
+        "title": "St. John · New Year",
+        "am": "ቅዱስ ዮሐንስ",
+        "start": 15,
+        "end": 24,
+        "kb": 5411
+      },
+      {
+        "title": "Metrate Re’isu",
+        "am": "ምትረተ ርእሱ",
+        "start": 24,
+        "end": 27,
+        "kb": 2175
+      },
+      {
+        "title": "Meskel · Finding of the True Cross",
+        "am": "መስቀል",
+        "start": 27,
+        "end": 33,
+        "kb": 3943
+      },
+      {
+        "title": "Bizuhan Maryam",
+        "am": "ብዙኃን ማርያም",
+        "start": 33,
+        "end": 41,
+        "kb": 5113
+      }
+    ]
+  },
+  {
+    "title": "Tikimt",
+    "am": "ጥቅምት",
+    "items": [
+      {
+        "title": "Abune Gebre Menfes Kidus",
+        "am": "አቡነ ገብረ መንፈስ ቅዱስ",
+        "start": 41,
+        "end": 45,
+        "kb": 2790
+      },
+      {
+        "title": "Abune Aregawi",
+        "am": "አቡነ አረጋዊ",
+        "start": 45,
+        "end": 51,
+        "kb": 3652
+      },
+      {
+        "title": "Medhane Alem",
+        "am": "መድኃኔ ዓለም",
+        "start": 51,
+        "end": 56,
+        "kb": 3172
+      }
+    ]
+  },
+  {
+    "title": "Hidar",
+    "am": "ኅዳር",
+    "items": [
+      {
+        "title": "Kuskuam",
+        "am": "ቁስቋም",
+        "start": 56,
+        "end": 62,
+        "kb": 3751
+      },
+      {
+        "title": "St. George",
+        "am": "ቅዱስ ጊዮርጊስ",
+        "start": 62,
+        "end": 68,
+        "kb": 3753
+      },
+      {
+        "title": "Four Living Creatures",
+        "am": "አርባዕቱ እንስሳ",
+        "start": 68,
+        "end": 73,
+        "kb": 3591
+      },
+      {
+        "title": "St. Hanna",
+        "am": "ቅድስት ሐና",
+        "start": 73,
+        "end": 77,
+        "kb": 2801
+      },
+      {
+        "title": "Archangel Michael",
+        "am": "ቅዱስ ሚካኤል",
+        "start": 77,
+        "end": 83,
+        "kb": 3812
+      },
+      {
+        "title": "Zion",
+        "am": "ጽዮን",
+        "start": 83,
+        "end": 90,
+        "kb": 4422
+      },
+      {
+        "title": "Priests of Heaven",
+        "am": "ካህናተ ሰማይ",
+        "start": 90,
+        "end": 96,
+        "kb": 3879
+      },
+      {
+        "title": "St. Mercurius",
+        "am": "ቅዱስ መርቆሬዎስ",
+        "start": 96,
+        "end": 101,
+        "kb": 3228
+      }
+    ]
+  },
+  {
+    "title": "Tahsas",
+    "am": "ታኅሣሥ",
+    "items": [
+      {
+        "title": "Presentation of Mary",
+        "am": "በዓታ ማርያም",
+        "start": 101,
+        "end": 106,
+        "kb": 3262
+      },
+      {
+        "title": "St. Samuel",
+        "am": "ቅዱስ ሳሙኤል",
+        "start": 106,
+        "end": 110,
+        "kb": 2720
+      },
+      {
+        "title": "Archangel Gabriel",
+        "am": "ቅዱስ ገብርኤል",
+        "start": 110,
+        "end": 117,
+        "kb": 4254
+      },
+      {
+        "title": "Deqsios",
+        "am": "ደቅስዮስ",
+        "start": 117,
+        "end": 122,
+        "kb": 3100
+      },
+      {
+        "title": "St. Tekle Haymanot",
+        "am": "ቅዱስ ተክለ ሃይማኖት",
+        "start": 122,
+        "end": 128,
+        "kb": 3567
+      },
+      {
+        "title": "Genna · Christmas",
+        "am": "ገና",
+        "start": 128,
+        "end": 135,
+        "kb": 3940
+      },
+      {
+        "title": "Nativity of Christ",
+        "am": "ልደት",
+        "start": 135,
+        "end": 140,
+        "kb": 3020
+      }
+    ]
+  },
+  {
+    "title": "Tir",
+    "am": "ጥር",
+    "items": [
+      {
+        "title": "Abba Libanos",
+        "am": "አባ ሊባኖስ",
+        "start": 140,
+        "end": 146,
+        "kb": 3549
+      },
+      {
+        "title": "Welde Negudguad",
+        "am": "ወልደ ነጎድጓድ",
+        "start": 146,
+        "end": 151,
+        "kb": 3147
+      },
+      {
+        "title": "Circumcision of Christ",
+        "am": "ግዝረት",
+        "start": 151,
+        "end": 155,
+        "kb": 2457
+      },
+      {
+        "title": "Holy Trinity",
+        "am": "ሥላሴ",
+        "start": 155,
+        "end": 160,
+        "kb": 2795
+      },
+      {
+        "title": "Timket · Epiphany",
+        "am": "ጥምቀት",
+        "start": 160,
+        "end": 166,
+        "kb": 3191
+      },
+      {
+        "title": "Cana of Galilee",
+        "am": "ቃና ዘገሊላ",
+        "start": 166,
+        "end": 171,
+        "kb": 3090
+      },
+      {
+        "title": "St. Kirkos",
+        "am": "ቅዱስ ቂርቆስ",
+        "start": 171,
+        "end": 176,
+        "kb": 2971
+      },
+      {
+        "title": "St. George",
+        "am": "ቅዱስ ጊዮርጊስ",
+        "start": 176,
+        "end": 182,
+        "kb": 3380
+      },
+      {
+        "title": "Asteriyo Maryam",
+        "am": "አስተርእዮ ማርያም",
+        "start": 182,
+        "end": 188,
+        "kb": 3564
+      }
+    ]
+  },
+  {
+    "title": "Yekatit",
+    "am": "የካቲት",
+    "items": [
+      {
+        "title": "Presentation of Christ",
+        "am": "ስምዖን",
+        "start": 188,
+        "end": 193,
+        "kb": 2983
+      },
+      {
+        "title": "Covenant of Mercy",
+        "am": "ኪዳነ ምሕረት",
+        "start": 193,
+        "end": 201,
+        "kb": 4553
+      }
+    ]
+  },
+  {
+    "title": "Megabit",
+    "am": "መጋቢት",
+    "items": [
+      {
+        "title": "Abune Gebre Menfes Kidus",
+        "am": "አቡነ ገብረ መንፈስ ቅዱስ",
+        "start": 201,
+        "end": 206,
+        "kb": 2983
+      },
+      {
+        "title": "Meskel · The Cross",
+        "am": "መስቀል",
+        "start": 206,
+        "end": 206,
+        "kb": 475
+      },
+      {
+        "title": "Medhane Alem",
+        "am": "መድኃኔ ዓለም",
+        "start": 207,
+        "end": 210,
+        "kb": 2311
+      },
+      {
+        "title": "Annunciation",
+        "am": "ትስብእት",
+        "start": 210,
+        "end": 216,
+        "kb": 3480
+      }
+    ]
+  },
+  {
+    "title": "Miazia",
+    "am": "ሚያዝያ",
+    "items": [
+      {
+        "title": "St. George",
+        "am": "ቅዱስ ጊዮርጊስ",
+        "start": 216,
+        "end": 222,
+        "kb": 3531
+      }
+    ]
+  },
+  {
+    "title": "Ginbot",
+    "am": "ግንቦት",
+    "items": [
+      {
+        "title": "Nativity of Mary",
+        "am": "ልደታ ማርያም",
+        "start": 222,
+        "end": 226,
+        "kb": 2704
+      },
+      {
+        "title": "St. Yared",
+        "am": "ቅዱስ ያሬድ",
+        "start": 226,
+        "end": 230,
+        "kb": 2571
+      },
+      {
+        "title": "Debre Mitmak",
+        "am": "ደብረ ምጥማቅ",
+        "start": 230,
+        "end": 234,
+        "kb": 2596
+      },
+      {
+        "title": "Ascension",
+        "am": "ዕርገት",
+        "start": 234,
+        "end": 240,
+        "kb": 3773
+      }
+    ]
+  },
+  {
+    "title": "Sene",
+    "am": "ሰኔ",
+    "items": [
+      {
+        "title": "Archangel Michael",
+        "am": "ቅዱስ ሚካኤል",
+        "start": 240,
+        "end": 244,
+        "kb": 2744
+      },
+      {
+        "title": "St. Mary",
+        "am": "ቅድስት ማርያም",
+        "start": 244,
+        "end": 249,
+        "kb": 3036
+      }
+    ]
+  },
+  {
+    "title": "Hamle",
+    "am": "ሐምሌ",
+    "items": [
+      {
+        "title": "St. Peter and St. Paul",
+        "am": "ጴጥሮስ ወጳውሎስ",
+        "start": 249,
+        "end": 254,
+        "kb": 3270
+      },
+      {
+        "title": "Holy Trinity",
+        "am": "ሥላሴ",
+        "start": 254,
+        "end": 260,
+        "kb": 3871
+      },
+      {
+        "title": "St. Kirkos",
+        "am": "ቅዱስ ቂርቆስ",
+        "start": 260,
+        "end": 265,
+        "kb": 3053
+      }
+    ]
+  },
+  {
+    "title": "Nehase & Pagumen",
+    "am": "ነሐሴና ጳጉሜን",
+    "items": [
+      {
+        "title": "Debre Tabor · Transfiguration",
+        "am": "ደብረ ታቦር",
+        "start": 265,
+        "end": 272,
+        "kb": 3892
+      },
+      {
+        "title": "Covenant of Mercy",
+        "am": "ኪዳነ ምሕረት",
+        "start": 272,
+        "end": 276,
+        "kb": 3221
+      },
+      {
+        "title": "St. Tekle Haymanot",
+        "am": "ቅዱስ ተክለ ሃይማኖት",
+        "start": 276,
+        "end": 281,
+        "kb": 3463
+      },
+      {
+        "title": "Archangel Raphael",
+        "am": "ቅዱስ ሩፋኤል",
+        "start": 281,
+        "end": 284,
+        "kb": 2459
+      }
+    ]
+  },
+  {
+    "title": "Seasonal hymns",
+    "am": "መዝሙር",
+    "items": [
+      {
+        "title": "St. John",
+        "am": "ዮሐንስ",
+        "start": 285,
+        "end": 289,
+        "kb": 2494
+      },
+      {
+        "title": "Church dedication",
+        "am": "ሕንፀተ ቤተ ክርስቲያን",
+        "start": 289,
+        "end": 289,
+        "kb": 514
+      },
+      {
+        "title": "The Cross",
+        "am": "መስቀል",
+        "start": 290,
+        "end": 292,
+        "kb": 1595
+      },
+      {
+        "title": "End of the rainy season",
+        "am": "ዕደተ ክረምት",
+        "start": 292,
+        "end": 292,
+        "kb": 499
+      },
+      {
+        "title": "Season of Flowers",
+        "am": "ዘጽጌ",
+        "start": 293,
+        "end": 302,
+        "kb": 5373
+      },
+      {
+        "title": "Astemhiro",
+        "am": "አስተምህሮ",
+        "start": 302,
+        "end": 308,
+        "kb": 4099
+      },
+      {
+        "title": "Sebket",
+        "am": "ስብከት",
+        "start": 308,
+        "end": 316,
+        "kb": 5441
+      },
+      {
+        "title": "Berhan",
+        "am": "ብርሃን",
+        "start": 316,
+        "end": 319,
+        "kb": 2450
+      },
+      {
+        "title": "Nolawi",
+        "am": "ኖላዊ",
+        "start": 319,
+        "end": 322,
+        "kb": 2396
+      },
+      {
+        "title": "Nativity",
+        "am": "ልደት",
+        "start": 322,
+        "end": 322,
+        "kb": 467
+      },
+      {
+        "title": "Circumcision of Christ",
+        "am": "ግዝረት",
+        "start": 323,
+        "end": 323,
+        "kb": 648
+      },
+      {
+        "title": "Season of Asteriyo",
+        "am": "ዘመነ አስተርእዮ",
+        "start": 324,
+        "end": 331,
+        "kb": 4196
+      },
+      {
+        "title": "Qebela",
+        "am": "ቅበላ",
+        "start": 331,
+        "end": 331,
+        "kb": 575
+      }
+    ]
+  },
+  {
+    "title": "Great Lent",
+    "am": "ዐቢይ ጾም",
+    "items": [
+      {
+        "title": "Zewerede",
+        "am": "ዘወረደ",
+        "start": 332,
+        "end": 335,
+        "kb": 2778
+      },
+      {
+        "title": "Kidist",
+        "am": "ቅድስት",
+        "start": 335,
+        "end": 338,
+        "kb": 2536
+      },
+      {
+        "title": "Mikurab",
+        "am": "ምኵራብ",
+        "start": 338,
+        "end": 338,
+        "kb": 713
+      },
+      {
+        "title": "Metsagu",
+        "am": "መጻጉዕ",
+        "start": 339,
+        "end": 342,
+        "kb": 2623
+      },
+      {
+        "title": "Debre Zeit",
+        "am": "ደብረ ዘይት",
+        "start": 342,
+        "end": 344,
+        "kb": 1971
+      },
+      {
+        "title": "Gebr Her",
+        "am": "ገብር ኄር",
+        "start": 344,
+        "end": 344,
+        "kb": 649
+      },
+      {
+        "title": "Nicodemus",
+        "am": "ኒቆዲሞስ",
+        "start": 345,
+        "end": 347,
+        "kb": 1705
+      },
+      {
+        "title": "Hosanna · Palm Sunday",
+        "am": "ሆሳዕና",
+        "start": 347,
+        "end": 353,
+        "kb": 3827
+      }
+    ]
+  },
+  {
+    "title": "Holy Week and Easter",
+    "am": "ሰሙነ ሕማማትና ትንሣኤ",
+    "items": [
+      {
+        "title": "Holy Saturday",
+        "am": "ቅዳሜ ስዑር",
+        "start": 353,
+        "end": 355,
+        "kb": 1661
+      },
+      {
+        "title": "Resurrection",
+        "am": "ትንሣኤ",
+        "start": 355,
+        "end": 364,
+        "kb": 5365
+      },
+      {
+        "title": "Monday",
+        "am": "ሰኑይ",
+        "start": 364,
+        "end": 364,
+        "kb": 525
+      },
+      {
+        "title": "Tuesday",
+        "am": "ሠሉስ",
+        "start": 365,
+        "end": 365,
+        "kb": 552
+      },
+      {
+        "title": "Wednesday",
+        "am": "ረቡዕ",
+        "start": 366,
+        "end": 368,
+        "kb": 1578
+      },
+      {
+        "title": "Thursday",
+        "am": "ኀሙስ",
+        "start": 368,
+        "end": 370,
+        "kb": 1598
+      },
+      {
+        "title": "Friday",
+        "am": "ዓርብ",
+        "start": 370,
+        "end": 372,
+        "kb": 1569
+      },
+      {
+        "title": "Saturday",
+        "am": "ቀዳሚት",
+        "start": 372,
+        "end": 372,
+        "kb": 529
+      },
+      {
+        "title": "After Communion",
+        "am": "ድኅረ ቁርባን",
+        "start": 373,
+        "end": 373,
+        "kb": 518
+      },
+      {
+        "title": "Webe Ahadu",
+        "am": "ወበአሐዱ",
+        "start": 374,
+        "end": 374,
+        "kb": 487
+      },
+      {
+        "title": "Season of Resurrection",
+        "am": "ዘመነ ትንሣኤ",
+        "start": 375,
+        "end": 379,
+        "kb": 2558
+      },
+      {
+        "title": "Pentecost",
+        "am": "ጰራቅሊጦስ",
+        "start": 379,
+        "end": 383,
+        "kb": 2502
+      },
+      {
+        "title": "Season of Ascension",
+        "am": "ዘመነ ዕርገት",
+        "start": 383,
+        "end": 386,
+        "kb": 1810
+      },
+      {
+        "title": "Abba Gerima",
+        "am": "አባ ገሪማ",
+        "start": 386,
+        "end": 386,
+        "kb": 472
+      },
+      {
+        "title": "Ascension hymns",
+        "am": "ዘመነ ዕርገት",
+        "start": 387,
+        "end": 387,
+        "kb": 474
+      }
+    ]
+  },
+  {
+    "title": "Rainy season",
+    "am": "ዘመነ ክረምት",
+    "items": [
+      {
+        "title": "Kiremt",
+        "am": "ክረምት",
+        "start": 388,
+        "end": 404,
+        "kb": 8441
+      },
+      {
+        "title": "Pagumen",
+        "am": "ጳጉሜን",
+        "start": 404,
+        "end": 405,
+        "kb": 786
+      }
+    ]
+  },
+  {
+    "title": "Archangel Michael · Monthly commemorations",
+    "am": "ወርኃ በዓል ዘሚካኤል",
+    "items": [
+      {
+        "title": "Meskerem",
+        "am": "መስከረም",
+        "start": 406,
+        "end": 409,
+        "kb": 2411
+      },
+      {
+        "title": "Tikimt",
+        "am": "ጥቅምት",
+        "start": 409,
+        "end": 413,
+        "kb": 2835
+      },
+      {
+        "title": "Tahsas",
+        "am": "ታኅሣሥ",
+        "start": 413,
+        "end": 417,
+        "kb": 2993
+      },
+      {
+        "title": "Yekatit",
+        "am": "የካቲት",
+        "start": 417,
+        "end": 421,
+        "kb": 2740
+      },
+      {
+        "title": "Miazia",
+        "am": "ሚያዝያ",
+        "start": 421,
+        "end": 425,
+        "kb": 2802
+      },
+      {
+        "title": "Ginbot",
+        "am": "ግንቦት",
+        "start": 425,
+        "end": 430,
+        "kb": 3176
+      },
+      {
+        "title": "Hamle",
+        "am": "ሐምሌ",
+        "start": 430,
+        "end": 432,
+        "kb": 1767
+      },
+      {
+        "title": "Nehase",
+        "am": "ነሐሴ",
+        "start": 432,
+        "end": 433,
+        "kb": 1228
+      }
+    ]
+  },
+  {
+    "title": "St. Mary · Monthly commemorations",
+    "am": "ወርኃ በዓል ዘማርያም",
+    "items": [
+      {
+        "title": "Tikimt",
+        "am": "ጥቅምት",
+        "start": 434,
+        "end": 439,
+        "kb": 3280
+      },
+      {
+        "title": "Tahsas",
+        "am": "ታኅሣሥ",
+        "start": 439,
+        "end": 439,
+        "kb": 685
+      },
+      {
+        "title": "Yekatit",
+        "am": "የካቲት",
+        "start": 440,
+        "end": 443,
+        "kb": 2431
+      },
+      {
+        "title": "Miazia",
+        "am": "ሚያዝያ",
+        "start": 443,
+        "end": 446,
+        "kb": 2287
+      },
+      {
+        "title": "Hamle",
+        "am": "ሐምሌ",
+        "start": 446,
+        "end": 449,
+        "kb": 2410
+      },
+      {
+        "title": "Nehase",
+        "am": "ነሐሴ",
+        "start": 449,
+        "end": 450,
+        "kb": 1289
+      }
+    ]
+  },
+  {
+    "title": "Feasts of the Lord · Monthly commemorations",
+    "am": "በዓለ እግዚአብሔር",
+    "items": [
+      {
+        "title": "Meskerem",
+        "am": "መስከረም",
+        "start": 451,
+        "end": 455,
+        "kb": 2694
+      },
+      {
+        "title": "Tikimt",
+        "am": "ጥቅምት",
+        "start": 455,
+        "end": 460,
+        "kb": 3186
+      },
+      {
+        "title": "Hidar",
+        "am": "ኅዳር",
+        "start": 460,
+        "end": 463,
+        "kb": 2239
+      },
+      {
+        "title": "Tir",
+        "am": "ጥር",
+        "start": 463,
+        "end": 468,
+        "kb": 3378
+      },
+      {
+        "title": "Yekatit",
+        "am": "የካቲት",
+        "start": 468,
+        "end": 470,
+        "kb": 1765
+      },
+      {
+        "title": "Miazia",
+        "am": "ሚያዝያ",
+        "start": 470,
+        "end": 475,
+        "kb": 3199
+      },
+      {
+        "title": "Ginbot",
+        "am": "ግንቦት",
+        "start": 475,
+        "end": 482,
+        "kb": 4289
+      },
+      {
+        "title": "Sene",
+        "am": "ሰኔ",
+        "start": 482,
+        "end": 485,
+        "kb": 2216
+      },
+      {
+        "title": "Hamle",
+        "am": "ሐምሌ",
+        "start": 485,
+        "end": 489,
+        "kb": 2800
+      },
+      {
+        "title": "Nehase",
+        "am": "ነሐሴ",
+        "start": 489,
+        "end": 492,
+        "kb": 2232
+      }
+    ]
+  },
+  {
+    "title": "Weekday hymns",
+    "am": "አርባዕት",
+    "items": [
+      {
+        "title": "Monday",
+        "am": "ሰኑይ",
+        "start": 493,
+        "end": 495,
+        "kb": 1346
+      },
+      {
+        "title": "Tuesday",
+        "am": "ሠሉስ",
+        "start": 495,
+        "end": 497,
+        "kb": 1382
+      },
+      {
+        "title": "Wednesday",
+        "am": "ረቡዕ",
+        "start": 497,
+        "end": 499,
+        "kb": 1252
+      },
+      {
+        "title": "Thursday",
+        "am": "ኀሙስ",
+        "start": 499,
+        "end": 501,
+        "kb": 1343
+      },
+      {
+        "title": "Friday",
+        "am": "ዓርብ",
+        "start": 501,
+        "end": 501,
+        "kb": 480
+      },
+      {
+        "title": "Saturday",
+        "am": "ቀዳሚት",
+        "start": 502,
+        "end": 504,
+        "kb": 1393
+      },
+      {
+        "title": "St. Mary",
+        "am": "ማርያም",
+        "start": 504,
+        "end": 504,
+        "kb": 442
+      }
+    ]
+  },
+  {
+    "title": "Additional texts",
+    "am": "ተጨማሪ ንባባት",
+    "items": [
+      {
+        "title": "Esme Kiyake",
+        "am": "እስመ ኪያከ",
+        "start": 505,
+        "end": 505,
+        "kb": 542
+      },
+      {
+        "title": "Selest",
+        "am": "ሠለስት",
+        "start": 506,
+        "end": 509,
+        "kb": 1922
+      },
+      {
+        "title": "Covenant of Peace",
+        "am": "ኪዳነ ሰላም",
+        "start": 509,
+        "end": 511,
+        "kb": 1406
+      },
+      {
+        "title": "Qine",
+        "am": "ቅኔ",
+        "start": 511,
+        "end": 517,
+        "kb": 3143
+      },
+      {
+        "title": "Mehatew",
+        "am": "መሐትው",
+        "start": 517,
+        "end": 539,
+        "kb": 10087
+      },
+      {
+        "title": "Solomon",
+        "am": "ሰሎሞን",
+        "start": 539,
+        "end": 543,
+        "kb": 2207
+      },
+      {
+        "title": "Additional notation",
+        "am": "ምልክቶች",
+        "start": 543,
+        "end": 543,
+        "kb": 429
+      },
+      {
+        "title": "Tefir",
+        "am": "ጠፈር",
+        "start": 544,
+        "end": 560,
+        "kb": 7808
+      }
+    ]
+  }
+]

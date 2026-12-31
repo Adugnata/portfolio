@@ -25,3 +25,7 @@ yarn-error.log*
 
 .idea/
 build-error.log
+.idea/
+
+# Reassembled from assets/pdf-parts during build
+/public/books/65194361774037c2e75e.pdf

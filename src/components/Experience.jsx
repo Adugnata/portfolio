@@ -13,7 +13,7 @@ export default function Experience({ experience }) {
                         </div>
                         <div>
                             <h2>{job.position}</h2>
-                            <p className="company">{job.company}{job.Client && ` · Client: ${job.Client}`}</p>
+                            <p className="company">{job.company}{job.Client && ` · Client — ${job.Client}`}</p>
                             <ul className="responsibilities">
                                 {job.responsibilities.map(item => <li key={item}>{item}</li>)}
                             </ul>

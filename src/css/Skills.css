@@ -1,62 +1,38 @@
-.skill-groups {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
+.engineering-page {
+    max-width: 970px;
+    margin-inline: auto;
+    padding-block: clamp(32px, 5vw, 60px);
 }
-
-.skill-group {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: clamp(19px, 3vw, 30px);
-}
-
-.skill-group h2 {
-    font: 400 clamp(1.4rem, 2.6vw, 1.9rem)/1.15 var(--serif);
-    margin-bottom: 18px;
-}
-
-.skill-group .tags {
-    gap: 8px;
-}
-
-.skill-group .tags li {
-    background: var(--background);
-    color: var(--muted);
-    padding: 6px 10px;
-}
-
-.skills-credentials {
-    margin-top: clamp(42px, 7vw, 76px);
-    padding-top: clamp(30px, 4vw, 48px);
-    border-top: 1px solid var(--line);
-}
-
-.skills-credentials h2 {
-    font: 400 clamp(1.9rem, 4vw, 2.6rem)/1.1 var(--serif);
+.engineering-page h1 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
     letter-spacing: -.04em;
+    margin-bottom: 30px;
 }
-
-.certification-list {
-    max-width: 760px;
-    margin: 18px 0 0;
-    padding: 0;
-    list-style: none;
-}
-
-.certification-list li {
-    display: flex;
-    flex-wrap: wrap;
+.engineering-row {
+    display: grid;
+    grid-template-columns: 30% minmax(0, 1fr);
     align-items: baseline;
-    justify-content: space-between;
-    gap: 4px 20px;
-    padding-block: 14px;
-    border-bottom: 1px solid var(--line);
+    gap: 10px 5%;
+    padding-block: clamp(20px, 3vw, 29px);
+    border-top: 1px solid var(--line);
+    line-height: 1.6;
 }
-
-.certification-name { font-weight: 600; }
-.certification-issuer { color: var(--muted); font-size: .9rem; }
-
-@media (max-width: 650px) {
-    .skill-groups { grid-template-columns: 1fr; }
+.engineering-row h2 {
+    color: var(--accent);
+    font: 400 clamp(1.3rem, 2.2vw, 1.55rem)/1.22 var(--serif);
+    letter-spacing: -.02em;
+    text-wrap: balance;
+}
+.skill-tools, .credential-list small {
+    display: block;
+    color: var(--muted);
+    font-size: .9rem;
+    margin-top: 7px;
+}
+.credential-list { list-style: none; margin: 0; padding: 0; }
+.credential-list li + li { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.credential-list small { margin-top: 2px; font-variant-numeric: tabular-nums; }
+.engineering-page .work-link { display: inline-block; margin-top: 12px; }
+@media (max-width: 700px) {
+    .engineering-row { grid-template-columns: minmax(0, 1fr); }
 }
