@@ -1,0 +1,15 @@
+{
+  "target": "public/books/65194361774037c2e75e.pdf",
+  "size": 386161964,
+  "sha256": "e612e4f6619c06ebdeafdfc09109a7f79757d97bcee592033d568f031e296903",
+  "parts": [
+    "liturgical-volume-01.part",
+    "liturgical-volume-02.part",
+    "liturgical-volume-03.part",
+    "liturgical-volume-04.part",
+    "liturgical-volume-05.part",
+    "liturgical-volume-06.part",
+    "liturgical-volume-07.part",
+    "liturgical-volume-08.part"
+  ]
+}

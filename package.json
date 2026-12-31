@@ -14,9 +14,12 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
+    "prestart": "node scripts/restore-pdf.mjs",
+    "prebuild": "node scripts/restore-pdf.mjs",
     "start": "vite --port 3000",
     "build": "vite build --outDir build",
-    "test": "vitest run --environment jsdom"
+    "test": "vitest run --environment jsdom",
+    "postbuild": "node scripts/static-routes.mjs"
   },
   "devDependencies": {
     "eslint": "^8.57.1",

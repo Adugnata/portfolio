@@ -1,38 +1,53 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, Navigate, useLocation } from 'react-router-dom';
+import { Chapters } from './Life';
+import Terrain from './Terrain';
+import '../css/Home.css';
 
-export default function About({ data }) {
-    const [currentRole] = data.experience;
+export default function About({ data, night }) {
+    const { search, hash } = useLocation();
+    const params = new URLSearchParams(search);
+    const section = params.get('section');
+    if (['body', 'mind', 'spirit'].includes(section)) {
+        params.delete('section');
+        return <Navigate replace to={{ pathname: '/' + section, search: params.toString(), hash }} />;
+    }
 
     return (
         <>
-            <section className="hero" aria-labelledby="hero-title">
+            <section className="hero" data-sky={night ? 'night' : 'day'} aria-labelledby="hero-title">
                 <div className="hero-copy">
-                    <p className="eyebrow">{data.title}</p>
-                    <h1 id="hero-title">Tesfamichael{' '}<br /><em>Adugna</em></h1>
+                    <h1 id="hero-title">{data.title}</h1>
                     <p className="hero-intro">{data.bio}</p>
+                    <p className="hero-intro">
+                        I run distances from 5K to ultramarathons. I also enjoy swimming, cycling,
+                        rock climbing, strength training, and tennis.
+                    </p>
+                    <p className="hero-intro">
+                        I study Ethiopian Orthodox chant (Zema) as part of my spiritual life.
+                    </p>
                     <div className="hero-actions">
-                        <Link to="/experience" className="button button-primary">View experience <span aria-hidden="true">↗</span></Link>
-                        <a href={data.linkedin} className="button button-secondary">LinkedIn <span aria-hidden="true">↗</span></a>
-                        <a href={data.github} className="button button-secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        <Link className="button button-primary" to="/experience">View experience <span aria-hidden="true">→</span></Link>
+                        <a href={data.github}>GitHub <span aria-hidden="true">↗</span></a>
+                        <a href={data.linkedin}>LinkedIn <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
-                <aside className="role-card" aria-labelledby="current-company">
-                    <p className="eyebrow role-label"><span aria-hidden="true" /> Current role</p>
-                    <div className="role-art" aria-hidden="true">
-                        <span /><span /><span /><span /><span /><span />
-                    </div>
-                    <div className="role-details">
-                        <h2 id="current-company">{currentRole.company}</h2>
-                        <p>{currentRole.position}</p>
-                        <p className="role-date">{currentRole.date}</p>
-                    </div>
-                </aside>
+                <Terrain night={night} />
             </section>
-            <section className="focus-grid" aria-label="Engineering focus">
-                <div><h2>Backend engineering</h2><p>Java · Spring Boot · TypeScript</p></div>
-                <div><h2>Distributed systems</h2><p>Microservices · Apache Kafka</p></div>
-                <div><h2>Cloud infrastructure</h2><p>Kubernetes · Azure · AWS · GCP</p></div>
+            <Chapters />
+            <section className="home-focus" aria-labelledby="focus-title">
+                <div className="section-heading">
+                    <h2 id="focus-title" className="section-title">Engineering focus</h2>
+                    <Link className="work-link" to="/skills">All skills <span aria-hidden="true">→</span></Link>
+                </div>
+                <div className="focus-grid">
+                    {data.skills.filter(group => group.highlight).map(({ title, tools }) => (
+                        <div key={title}>
+                            <h3>{title}</h3>
+                            <p>{tools.slice(0, 4).join(' · ')}</p>
+                        </div>
+                    ))}
+                </div>
             </section>
         </>
     );
